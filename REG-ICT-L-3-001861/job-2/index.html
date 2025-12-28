@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Agricultural Information Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+</head>
+<body class="bg-green-50 text-gray-800">
+
+  <!-- Navbar -->
+  <div class="navbar bg-base-100 shadow-sm">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+          </svg>
+        </div>
+        <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="farming.html">Farming</a></li>
+          <li><a href="crop.html">Crop</a></li>
+          <li><a href="pest.html">Pest</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-ghost text-xl">AgriHub</a>
+    </div>
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="farming.html">Farming</a></li>
+        <li><a href="crop.html">Crop</a></li>
+        <li><a href="pest.html">Pest</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero / Introduction -->
+  <section class="bg-blue-600 text-white py-16">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+      
+      <!-- Text -->
+      <div>
+        <h1 class="text-4xl font-bold mb-4">Agricultural Information Hub</h1>
+        <p class="text-lg">Reliable agricultural knowledge for farmers.</p>
+      </div>
+
+      <!-- Image -->
+      <div>
+        <img src="asset/Reliable agricultural knowledge for farmers..jpg" 
+             alt="Agriculture Image"
+             class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Featured Section -->
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-semibold text-center mb-10">Featured Information</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- Farming Guides -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+          <img src="asset/Practical farming guidance..jpg" 
+               alt="Farming Guides"
+               class="w-full h-40 object-cover hover:scale-105 transition-transform duration-300">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Farming Guides</h3>
+            <p class="text-sm text-gray-600">Practical farming guidance.</p>
+          </div>
+        </div>
+
+        <!-- Crop Details -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+          <img src="asset/Crop Details.jpg" 
+               alt="Crop Details"
+               class="w-full h-40 object-cover hover:scale-105 transition-transform duration-300">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Crop Details</h3>
+            <p class="text-sm text-gray-600">Information about crops.</p>
+          </div>
+        </div>
+
+        <!-- Pest Control -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+          <img src="asset/Pest Control.jpg" 
+               alt="Pest Control"
+               class="w-full h-40 object-cover hover:scale-105 transition-transform duration-300">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Pest Control</h3>
+            <p class="text-sm text-gray-600">Crop protection strategies.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-red-600 text-white py-4 text-center">
+    <p class="text-sm">© 2025 Agricultural Information Hub</p>
+  </footer>
+
+</body>
+</html>

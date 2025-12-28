@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Agricultural Information Hub</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- daisyUI -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+</head>
+
+<body class="bg-green-50 text-gray-800">
+
+  <!-- Navbar -->
+  <div class="navbar bg-base-100 shadow-sm">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+          </svg>
+        </div>
+     <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="farming.html">Farming</a></li>
+          <li><a href="crop.html">Crop</a></li>
+          <li><a href="pest.html">Pest</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-ghost text-xl">AgriHub</a>
+    </div>
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="farming.html">Farming</a></li>
+        <li><a href="crop.html">Crop</a></li>
+        <li><a href="pest.html">Pest</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="bg-blue-600 text-white py-16">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h1 class="text-4xl font-bold mb-4">Contact Us</h1>
+      <p class="text-lg">Get advice and information from agricultural experts</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10">
+
+      <!-- Contact Form -->
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-8">
+        <h2 class="text-2xl font-semibold mb-6">Send Your Inquiry</h2>
+
+        <form class="space-y-4">
+
+          <div>
+            <label class="label"><span class="label-text">Name</span></label>
+            <input type="text" placeholder="Your Name" class="input input-bordered w-full" />
+          </div>
+
+          <div>
+            <label class="label"><span class="label-text">Email</span></label>
+            <input type="email" placeholder="Your Email" class="input input-bordered w-full" />
+          </div>
+
+          <div>
+            <label class="label"><span class="label-text">Subject</span></label>
+            <input type="text" placeholder="Subject" class="input input-bordered w-full" />
+          </div>
+
+          <div>
+            <label class="label"><span class="label-text">Message</span></label>
+            <textarea placeholder="Write your message" class="textarea textarea-bordered w-full"></textarea>
+          </div>
+
+          <div>
+            <label class="label"><span class="label-text">Attachment (Optional)</span></label>
+            <input type="file" class="file-input file-input-bordered w-full" />
+          </div>
+
+<button class="btn w-full bg-green-500 text-white hover:bg-green-700 transition-colors duration-300">
+  Submit
+</button>
+
+        </form>
+      </div>
+
+      <!-- Contact Information -->
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-8">
+        <h2 class="text-2xl font-semibold mb-6">Contact Information</h2>
+
+        <p class="mb-4 text-gray-600">For direct communication with agricultural advisors or extension services:</p>
+
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Email:</strong> support@agrihub.com</li>
+          <li><strong>Phone:</strong> +880 1234 567 890</li>
+          <li><strong>Office:</strong> Agricultural Extension Center, Bangladesh</li>
+          <li><strong>Hours:</strong> Sunday – Thursday, 9:00 AM – 5:00 PM</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-red-600 text-white py-4 text-center">
+    <p class="text-sm">© 2025 Agricultural Information Hub</p>
+  </footer>
+
+</body>
+</html>

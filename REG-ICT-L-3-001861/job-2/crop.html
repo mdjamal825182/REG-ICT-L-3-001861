@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crop Details | Agricultural Information Hub</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- daisyUI -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+</head>
+
+<body class="bg-green-50 text-gray-800">
+
+  <!-- Navbar -->
+  <div class="navbar bg-base-100 shadow-sm">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+            viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+          </svg>
+        </div>
+    <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="farming.html">Farming</a></li>
+          <li><a href="crop.html">Crop</a></li>
+          <li><a href="pest.html">Pest</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-ghost text-xl">AgriHub</a>
+    </div>
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="farming.html">Farming</a></li>
+        <li><a href="crop.html">Crop</a></li>
+        <li><a href="pest.html">Pest</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Hero Section -->
+  <section class="bg-blue-600 text-white py-16">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+
+      <div>
+        <h1 class="text-4xl font-bold mb-4">
+          Crop Details
+        </h1>
+        <p class="text-lg">
+          Comprehensive information on crops for effective farming.
+        </p>
+      </div>
+
+      <div>
+        <img src="asset/Comprehensive information.jpg"
+          alt="Crop Details"
+          class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Crop Categories -->
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <h2 class="text-2xl font-semibold text-center mb-10">
+        Major Crop Categories
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+
+        <div class="bg-white rounded-lg shadow p-6 text-center hover:shadow-lg transition">
+          <img src="asset/Grains.jpg"
+            class="mx-auto mb-4 rounded-full hover:scale-105 transition-transform duration-300" alt="Grains">
+          <h3 class="font-semibold">Grains</h3>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-6 text-center hover:shadow-lg transition">
+          <img src="asset/Fruits.jpg"
+            class="mx-auto mb-4 rounded-full hover:scale-105 transition-transform duration-300" alt="Fruits">
+          <h3 class="font-semibold">Fruits</h3>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-6 text-center hover:shadow-lg transition">
+          <img src="asset/Vegetables.jpg"
+            class="mx-auto mb-4 rounded-full hover:scale-105 transition-transform duration-300" alt="Vegetables">
+          <h3 class="font-semibold">Vegetables</h3>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-6 text-center hover:shadow-lg transition">
+          <img src="asset/Cash Crops.jpg"
+            class="mx-auto mb-4 rounded-full hover:scale-105 transition-transform duration-300" alt="Cash Crops">
+          <h3 class="font-semibold">Cash Crops</h3>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Crop Profiles -->
+  <section class="py-16 bg-green-100">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <h2 class="text-2xl font-semibold text-center mb-10">
+        Crop Profiles
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- Rice -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+          <img src="asset/Grains.jpg"
+            alt="Rice"
+            class="w-full h-40 object-cover hover:scale-105 transition-transform duration-300">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Rice</h3>
+            <p class="text-sm text-gray-600 mb-2">
+              Soil: Clay loam | Climate: Warm & humid
+            </p>
+            <p class="text-sm">
+              Nutrition: Carbohydrates, Energy  
+              <br>
+              Uses: Staple food crop
+            </p>
+          </div>
+        </div>
+
+        <!-- Wheat -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+          <img src="asset/Fruits.jpg"
+            alt="Wheat"
+            class="w-full h-40 object-cover hover:scale-105 transition-transform duration-300">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Wheat</h3>
+            <p class="text-sm text-gray-600 mb-2">
+              Soil: Loamy | Climate: Cool & dry
+            </p>
+            <p class="text-sm">
+              Nutrition: Protein, Fiber  
+              <br>
+              Uses: Flour, bread
+            </p>
+          </div>
+        </div>
+
+        <!-- Tomato -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+          <img src="asset/Cash Crops.jpg"
+            alt="Tomato"
+            class="w-full h-40 object-cover hover:scale-105 transition-transform duration-300">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Tomato</h3>
+            <p class="text-sm text-gray-600 mb-2">
+              Soil: Sandy loam | Climate: Moderate
+            </p>
+            <p class="text-sm">
+              Nutrition: Vitamins A & C  
+              <br>
+              Uses: Vegetable, processing
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-red-600 text-white py-4 text-center">
+    <p class="text-sm">
+      © 2025 Agricultural Information Hub
+    </p>
+  </footer>
+
+</body>
+</html>
